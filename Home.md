@@ -1,5 +1,5 @@
 フォルダ構成と役割
-
+```
 [build]
 [config]
 [src]
@@ -18,3 +18,4 @@
   ┣ src  // 
   ┗ unit // 
 index.html
+```
